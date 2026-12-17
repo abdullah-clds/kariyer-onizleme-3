@@ -1,0 +1,6 @@
+:HL["/kariyer-onizleme-3/_next/static/chunks/1f4cb0c971ee0cb5.css","style"]
+:HL["/kariyer-onizleme-3/_next/static/media/1a099d89ee94ee96-s.p.f6ed4c33.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kariyer-onizleme-3/_next/static/media/1bffadaabf893a1e-s.p.9b3b2519.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kariyer-onizleme-3/_next/static/media/83afe278b6a6bb3c-s.p.db206357.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kariyer-onizleme-3/_next/static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"buildId":"y35MDu-O20KeFWmUgL3Ur","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"etkinlikler","paramType":null,"paramKey":"etkinlikler","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"anestezi-gunlugu-akademisi","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

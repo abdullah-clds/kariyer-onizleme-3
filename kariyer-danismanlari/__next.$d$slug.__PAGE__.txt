@@ -1,0 +1,319 @@
+1:"$Sreact.fragment"
+2:I[47786,["/kariyer-onizleme-3/_next/static/chunks/e1b62a26bd4e5bf0.js","/kariyer-onizleme-3/_next/static/chunks/2b605696083afd85.js","/kariyer-onizleme-3/_next/static/chunks/95fa2294605886a5.js","/kariyer-onizleme-3/_next/static/chunks/57b3535f0a78e4e1.js"],"default"]
+3:I[22390,["/kariyer-onizleme-3/_next/static/chunks/e1b62a26bd4e5bf0.js","/kariyer-onizleme-3/_next/static/chunks/2b605696083afd85.js","/kariyer-onizleme-3/_next/static/chunks/95fa2294605886a5.js","/kariyer-onizleme-3/_next/static/chunks/57b3535f0a78e4e1.js"],"default"]
+a:I[22016,["/kariyer-onizleme-3/_next/static/chunks/e1b62a26bd4e5bf0.js","/kariyer-onizleme-3/_next/static/chunks/2b605696083afd85.js","/kariyer-onizleme-3/_next/static/chunks/95fa2294605886a5.js","/kariyer-onizleme-3/_next/static/chunks/57b3535f0a78e4e1.js"],""]
+d:I[5500,["/kariyer-onizleme-3/_next/static/chunks/e1b62a26bd4e5bf0.js","/kariyer-onizleme-3/_next/static/chunks/2b605696083afd85.js","/kariyer-onizleme-3/_next/static/chunks/95fa2294605886a5.js","/kariyer-onizleme-3/_next/static/chunks/57b3535f0a78e4e1.js"],"Image"]
+13:I[97367,["/kariyer-onizleme-3/_next/static/chunks/ff1a16fafef87110.js","/kariyer-onizleme-3/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+14:"$Sreact.suspense"
+4:T636,<p>Avrupa Birliği’ne üye ve aday ülkelerin eğitim bakanlarının 2003’te Berlin’de yaptıkları toplantı sonunda yayınladıkları bildiride yer alan hedeflerden biri de yükseköğrenimini tamamlayan herkese diplomalarıyla birlikte bir Diploma Eki (Diploma Supplement – DS) verilmesidir. Ücretsiz verilen bu belge, Avrupa’da yaygın olarak kullanılan bir dilde yazılmış olmalıdır.</p><p>Kapadokya Üniversitesi bu doğrultuda 2016-2017 Akademik Yılı’ndan itibaren mezunlarına diplomalarıyla birlikte bir Diploma Eki vermeye başlamıştır. Kapadokya Ünversitesi’nin verdiği Diploma Eki İngilizce olarak hazırlanmaktadır. Bu belge ön lisans diplomalarıyla birlikte ücretsiz olarak verilir ve birlikte verildiği diplomayla geçerlidir.</p><p>Diploma Eki’nin akademik derecelerde karşılaştırılabilirlik ve şeffaflık sağlaması, böylece istihdamı kolaylaştırması ve daha üst akademik çalışmalara yöneleceklere kolaylıklar getirmesi amaçlanmaktadır. Bu nedenle Diploma Eki’nin kuruluşlar ve işverenler tarafından yaygın olarak kullanımı önerilmektedir.</p><p>Diploma Eki’nin şablonu Avrupa Komisyonu, Avrupa Konseyi ve UNESCO-CEPES tarafından denenmiş ve geliştirilmiştir. T.C. Yükseköğretim Kurulu tarafından da esas alınan bu şablonun, yükseköğretim kurumlarımız tarafından kullanılmasına karar verilmiştir. Diploma eki, bir özgeçmiş (CV) değildir ve transkript (not çizelgesi) veya diploma yerine geçmez. Diploma eki, akademik veya meslekî tanınmayı garantileyen bir belge değildir.</p>0:{"buildId":"y35MDu-O20KeFWmUgL3Ur","rsc":["$","$1","c",{"children":[["$","$L2",null,{"children":[["$","$L3",null,{"config":{"brandName":"Kapadokya Üniversitesi","officeName":"Kariyer Yönetimi ve Mezun İlişkileri Ofisi","shortTitle":"KÜN Kariyer","motto":"Akıl · Ahlak · Adalet · Adap","siteUrl":"https://kariyer.kapadokya.edu.tr","universityUrl":"https://kapadokya.edu.tr","logo":{"url":"/kariyer-onizleme-3/media/2024/07/logo-4.png","originalPath":"2024/07/logo-4.png","alt":"","width":1278,"height":347,"aspectRatio":3.683,"fitMode":"cover","sizeBytes":38382,"mimeType":"image/png"},"contact":{"campus":"Mustafapaşa Yerleşkesi","address":"50420 - Mustafapaşa, Ürgüp / Nevşehir","phone":"(384) 353 5009","phoneHref":"tel:+903843535009","careerEmail":"kariyer@kapadokya.edu.tr","alumniEmail":"mezun@kapadokya.edu.tr"},"socials":[{"label":"LinkedIn","href":"https://www.linkedin.com/showcase/k%C3%BCn-kariyer/"},{"label":"X (Twitter)","href":"https://x.com/kunkariyer"},{"label":"Instagram","href":"https://www.instagram.com/kunkariyer/"}],"externalPortals":[{"label":"Yetenek Kapısı","href":"https://www.yetenekkapisi.org/","description":"Cumhurbaşkanlığı İnsan Kaynakları Ofisi kariyer platformu"},{"label":"Mezun Bilgi Sistemi","href":"https://mezun.kapadokya.edu.tr/mezun-iliskileri/mezun-bilgi-sistemi","description":"Kapadokya Üniversitesi resmi mezun portalı"},{"label":"KÜN Kart","href":"https://kapadokya.edu.tr/kunkart","description":"Öğrenci ve mezun ayrıcalık kartı"},{"label":"KÜN Mobil (Mezun Kart)","href":"https://ogek.kapadokya.edu.tr/ogrenci/kun-mobil/","description":"Dijital mezun kartı ve mobil servisler"},{"label":"Mezunlar Derneği (KÜNMED)","href":"https://mezun.kapadokya.edu.tr/mezun-iliskileri/mezunlar-dernegi","description":"Kapadokya Üniversitesi Mezunlar Derneği"},{"label":"Kapadokya Üniversitesi","href":"https://kapadokya.edu.tr","description":"Üniversite ana web sitesi"},{"label":"KVKK Aydınlatma Metni","href":"https://kapadokya.edu.tr/kvkk","description":"Kişisel Verilerin Korunması Kanunu bilgilendirmesi"}],"partners":[{"name":"Cumhurbaşkanlığı Yetenek Kapısı","role":"Ulusal Kariyer Platformu","href":"/cumhurbaskanligi-insan-kaynaklari-ofisinin-dijital-platformu-yetenek-kapisi"},{"name":"İŞKUR","role":"İş Kulübü & Kariyer Eğitimleri","href":"/arama?q=%C4%B0%C5%9EKUR"},{"name":"Türk Hava Yolları / Turkish DO&CO","role":"Havacılık Kariyer & Staj Fırsatları","href":"/arama?q=THY"},{"name":"Kariyer.net","role":"Kariyer Günleri & Seminerler","href":"/arama?q=Kariyer.net"},{"name":"Anadolu Sigorta","role":"İşe Alım & Kariyer İlanları","href":"/arama?q=Anadolu%20Sigorta"},{"name":"Doğuş Grubu & Doğuş Teknoloji","role":"Kariyer Günü & Staj Programları","href":"/arama?q=Do%C4%9Fu%C5%9F"},{"name":"Vodafone","role":"Uzun Dönem Staj Programı","href":"/arama?q=Vodafone"},{"name":"Enerjisa","role":"Genç Yetenek Programları","href":"/arama?q=Enerjisa"},{"name":"Oyak Renault","role":"Summership Staj Programı","href":"/arama?q=Renault"},{"name":"Borusan","role":"Borusan Alpha Staj Programları","href":"/arama?q=Borusan"},{"name":"Turkcell","role":"Teknoloji ve Kariyer Yarışmaları","href":"/arama?q=Turkcell"},{"name":"Aksa","role":"Aksa Yetenek Programı","href":"/arama?q=Aksa"}],"teamMembers":[{"name":"Meliz Özsoy Köse","role":"Ofis Koordinatörü","email":"meliz.kose@kapadokya.edu.tr","photo":{"url":"/kariyer-onizleme-3/media/2026/06/meliz.jpeg","originalPath":"2026/06/meliz.jpeg","alt":"Meliz Özsoy Köse","width":745,"height":745,"aspectRatio":1,"fitMode":"contain","sizeBytes":83007,"mimeType":"image/jpeg"}},{"name":"Büşra Nur Adaş","role":"Ofis Personeli","email":"busra.adas@kapadokya.edu.tr","photo":{"url":"/kariyer-onizleme-3/media/2026/06/busra.jpeg","originalPath":"2026/06/busra.jpeg","alt":"Büşra Nur Adaş","width":800,"height":800,"aspectRatio":1,"fitMode":"contain","sizeBytes":61812,"mimeType":"image/jpeg"}},{"name":"Esma Coşkuner","role":"Ofis Personeli (Kariyer Koçu)","email":"esma.coskuner@kapadokya.edu.tr","photo":{"url":"/kariyer-onizleme-3/media/2026/10/Esma-Coskuner.jpeg","originalPath":"2026/10/Esma-Coskuner.jpeg","alt":"Esma Coşkuner","width":1146,"height":1600,"aspectRatio":0.716,"fitMode":"contain","sizeBytes":98277,"mimeType":"image/jpeg"}}],"careerAdvisors":[],"faqs":[{"question":"Kariyer Yönetimi ve Mezun İlişkileri Ofisi hizmetlerinden kimler yararlanabilir?","answerHtml":"<div role=\"tabpanel\" aria-labelledby=\"ui-id-1\" aria-hidden=\"false\"><p>Kariyer Yönetimi ve Mezun İlişkileri Ofisinin hizmetlerinden Üniversitemizin tüm öğrencileri (ön lisans, lisans, lisans üstü) ve mezunlarımız yararlanabilir.</p></div>"},{"question":"KÜN Mezun Bilgi Sistemi nedir? Ne işe yarar?","answerHtml":"<div role=\"tabpanel\" aria-labelledby=\"ui-id-3\" aria-hidden=\"false\"><div role=\"tabpanel\" aria-labelledby=\"ui-id-3\" aria-hidden=\"false\"><p>Kapadokya Üniversitesi Mezun Bilgi Sistemi, mezunlarımız ile üniversitemiz arasındaki iletişimi güçlendirmek amacıyla mobil uygulama üzerinden güncellenen bir platformdur. Mezunlarımız bu sistem aracılığıyla iletişim bilgilerini güncelleyebilir, üniversitemizden haber ve duyuruları takip edebilir, dijital KÜN Mezun Kartına erişebilir ve kariyer fırsatları ile etkinliklerden haberdar olabilirler. Bilgilerin güncel tutulması, sağlıklı ve sürdürülebilir iletişim açısından büyük önem taşımaktadır.</p></div></div>"},{"question":"KÜN Mezun Bilgi Sisteminde yer alan bilgilerimi nasıl güncellerim?","answerHtml":"<div role=\"tabpanel\" aria-labelledby=\"ui-id-5\" aria-hidden=\"false\"><p>Mezun Bilgi Sistemine https://mezun.kapadokya.edu.tr/ adresindeki  Kün Mobil Seçeneğinden Ulaşabilirsiniz.</p><p>Ayrıca Direkt olarak gitmek  için<a href=\"https://ogek.kapadokya.edu.tr/ogrenci/kun-mobil/\"> tıklayınız.</a></p></div>"},{"question":"Mezun kartı ne işe yarar?","answerHtml":"<div role=\"tabpanel\" aria-labelledby=\"ui-id-7\" aria-hidden=\"false\"><p>Mezun kartı, Üniversitemiz mezunlarına, yerleşkelerimize giriş kolaylığı, kütüphaneden yararlanma olanağı, sürekli eğitim merkezimiz ve anlaşmalı kuruluşlar tarafından uygulanan indirimlerden faydalanabilme ve Ofisimizin ve mezunlar derneğinin düzenleyeceği etkinliklere katılabilme imkânı sağlamaktadır.</p></div>"},{"question":"Mezun kartımı nasıl edinebilirim?","answerHtml":"<div role=\"tabpanel\" aria-labelledby=\"ui-id-9\" aria-hidden=\"false\"><p>Mezun Kartları artık dijital olarak sunulmaktadır. Kapadokya Üniversitesi mezunları, dijital mezun kartlarına üniversitenin mobil uygulaması üzerinden kolayca erişebilmektedir. Konuyla ilgili sorularınız için <a href=\"mailto:mezun@kapadokya.edu.tr\">mezun@kapadokya.edu.tr</a> adresi üzerinden Kariyer Yönetimi ve Mezun İlişkileri Ofisi ile iletişime geçebilirsiniz.</p></div>"},{"question":"Diploma Eki Nedir?","answerHtml":"$4"},{"question":"Diploma Ekinin öğrencilere sağladığı kazanımlar nelerdir?","answerHtml":"<p>• Yurtdışında daha okunabilir ve mukayese edilebilir bir diploma.</p><p>• Öğrencinin akademik güzergâhının ve yurtdışında edindiği yeti ve becerilerin tam bir tarif.</p><p>• Öğrencinin başarı ve yetilerinin nesnel ve âdil değerlendirmesi.</p><p>• Geleceğe yönelik olarak yurtdışında iş ve eğitim olanaklarına daha rahat ulaşma olanağı.</p>"},{"question":"Diploma Eki ne için gereklidir?","answerHtml":"<p>Bugün tüm dünyada yeni diploma ve sertifikasyon şekilleri gelişmekte; hızla değişen iktisadî, siyasal ve teknolojik gelişmeler karşısında ülkeler öğrenci başarı değerlendirme tarz ve eğitim sistemlerini sürekli olarak değiştirmektedir. Sayıları hızla artan hareketli yurttaşlar, yeti ve becerilerinin âdil değerlendirmesini talep etmektedir. Yeti ve becerilerin tanınmaması ya da yanlış veya eksik değerlendirilmesi küresel bir sorun haline gelmiştir. Orijinal diploma ve diğer belgeler kendi başlarına yeterli açıklayıcı bilgi arz etmediklerinden dolayı, ayrıntılı ek açıklama tedarik etmeden bir diplomanın düzey ve işlevini kabul ettirmek son derece güç hal almıştır.</p>"},{"question":"Diplomamı almak için Kariyer Yönetimi ve Mezun İlişkileri Ofisine başvurabilir miyim?","answerHtml":"<div role=\"tabpanel\" aria-labelledby=\"ui-id-17\" aria-hidden=\"false\"><p>Hayır. Üniversitemizde diplomalar Öğrenci İşleri Dairesi tarafından hazırlanmakta ve verilmektedir. Başvurular bu daireye yapılmalıdır.</p></div>"},{"question":"Kariyer Yönetimi ve Mezun İlişkileri Ofisi'ne nasıl ulaşabilirim?","answerHtml":"<div role=\"tabpanel\" aria-labelledby=\"ui-id-17\" aria-hidden=\"false\"><p>Kariyer Yönetimi ve Mezun İlişkileri Ofisi, Mustafapaşa Yerleşkesi, Ek Hizmet Binasında yer almaktadır.</p><p>Ofisimize, <a href=\"mailto:kariyer@kapadokya.edu.tr\">kariyer@kapadokya.edu.tr</a> ve <a href=\"mailto:mezun@kapadokya.edu.tr\">mezun@kapadokya.edu.tr</a> adreslerinden e-posta ile veya 0384 353 5009 – 1192 dahili, 0537 598 6671 telefon numaralarından ulaşılabilmektedir.</p></div>"},{"question":"Kariyer koçluğu hizmeti almak istiyorum. Ne yapmalıyım?","answerHtml":"<div role=\"tabpanel\" aria-labelledby=\"ui-id-17\" aria-hidden=\"false\"><div role=\"tabpanel\" aria-labelledby=\"ui-id-21\" aria-hidden=\"false\"><p>Talebinizi <a href=\"mailto:kariyer@kapadokya.edu.tr\">kariyer@kapadokya.edu.tr</a> adresine e-posta yolu ile iletmeniz halinde, koçlarımız sizinle temasa geçecektir.</p></div></div>"},{"question":"Kariyer Yönetimi ve Mezun İlişkileri Ofisinin düzenlemesini istediğim bazı eğitimler ve etkinlikler var. Ne yapmalıyım?","answerHtml":"<div role=\"tabpanel\" aria-labelledby=\"ui-id-17\" aria-hidden=\"false\"><div role=\"tabpanel\" aria-labelledby=\"ui-id-21\" aria-hidden=\"false\"><div role=\"tabpanel\" aria-labelledby=\"ui-id-23\" aria-hidden=\"false\"><section><div><div><div><div role=\"tablist\"><div role=\"tabpanel\" aria-labelledby=\"ui-id-25\" aria-hidden=\"false\"><p>Talebinizi <a href=\"mailto:kariyer@kapadokya.edu.tr\">kariyer@kapadokya.edu.tr</a> adresine e-posta yolu ile iletmelisiniz. Sizinle en kısa zamanda temasa geçilecektir.</p></div></div></div></div></div></section></div></div></div>"}],"publicDocuments":[{"title":"Kariyer Ofisi CV Şablonu (Türkçe)","url":"/kariyer-onizleme-3/media/2026/06/kariyer_ofisi_cv_sablonu_-turkce.docx","mimeType":"application/vnd.openxmlformats-officedocument.wordprocessingml.document","sizeBytes":20748},{"title":"Kariyer Ofisi CV Şablonu (İngilizce)","url":"/kariyer-onizleme-3/media/2026/06/kariyer_ofisi_cv_sablonu_ingilizce.docx","mimeType":"application/vnd.openxmlformats-officedocument.wordprocessingml.document","sizeBytes":18594},{"title":"Kariyer Yönetimi ve Mezun İlişkileri Ofisi Çalışma Talimatı (Rev. 03)","url":"/kariyer-onizleme-3/media/2026/06/KYM.TL_.001.KARIYER-YONETIMI-VE-MEZUN-ILISKILERI-OFISI-CALISMA-TALIMATIRev03.pdf","mimeType":"application/pdf","sizeBytes":217533},{"title":"2025-2026 Akademik Yılı Faaliyet Raporu","url":"/kariyer-onizleme-3/media/2026/07/Kariyer_Ofisi_Faaliyet_Raporu_2025_2026.pdf","mimeType":"application/pdf","sizeBytes":267925},{"title":"Kariyer Topluluğu 2025-2026 Bahar Dönemi Bülteni","url":"/kariyer-onizleme-3/media/2026/07/Kariyer-Toplulugu-2025-2026-Bahar-Donemi-Bulteni.pdf","mimeType":"application/pdf","sizeBytes":11706998},{"title":"Yetenek Kapısına Neden Kayıt Olmalısın?","url":"/kariyer-onizleme-3/media/2024/08/yetenek-kapisina-neden-kayit-olmalisin.pdf","mimeType":"application/pdf","sizeBytes":1229318},{"title":"Kapadokya Üniversitesi Mezunlar Derneği Tüzüğü","url":"/kariyer-onizleme-3/media/2024/08/Mezunlar-Dernegi-Tuzugu.pdf","mimeType":"application/pdf","sizeBytes":7239838},{"title":"KÜNMED Misyon, Vizyon ve Faaliyetler","url":"/kariyer-onizleme-3/media/2025/11/KUNMED-MSIYON-VIZYON-FAALIYETLER.pdf","mimeType":"application/pdf","sizeBytes":413882},{"title":"Mezunlar Derneği Üyelik Başvuru Formu","url":"/kariyer-onizleme-3/media/2025/06/KYM.FR_.007.MEZUNLAR-DERNEGI-UYELIK-BASVURU-FORMU.docx","mimeType":"application/vnd.openxmlformats-officedocument.wordprocessingml.document","sizeBytes":983085}],"editorialImages":{"graduation":{"url":"/kariyer-onizleme-3/media/2025/03/DSC01407_mezun_s_1.jpg","originalPath":"2025/03/DSC01407_mezun_s_1.jpg","alt":"","width":1140,"height":450,"aspectRatio":2.533,"fitMode":"cover","sizeBytes":136542,"mimeType":"image/jpeg"},"graduationWide":{"url":"/kariyer-onizleme-3/media/2025/03/IMG_9980_mezun_w-1.jpg","originalPath":"2025/03/IMG_9980_mezun_w-1.jpg","alt":"","width":1140,"height":450,"aspectRatio":2.533,"fitMode":"cover","sizeBytes":115196,"mimeType":"image/jpeg"},"alumniBanner":{"url":"/kariyer-onizleme-3/media/2025/03/1140x450-mezunlarimiz_2-1.jpg","originalPath":"2025/03/1140x450-mezunlarimiz_2-1.jpg","alt":"","width":1140,"height":450,"aspectRatio":2.533,"fitMode":"cover","sizeBytes":122575,"mimeType":"image/jpeg"},"careerFair":{"url":"/kariyer-onizleme-3/media/2024/08/KARIYER-FUARI.jpg","originalPath":"2024/08/KARIYER-FUARI.jpg","alt":"","width":1240,"height":620,"aspectRatio":2,"fitMode":"cover","sizeBytes":415629,"mimeType":"image/jpeg"},"regionalFair":{"url":"/kariyer-onizleme-3/media/2024/08/Orta-Anadolu-Kariyer-Fuari-.jpg","originalPath":"2024/08/Orta-Anadolu-Kariyer-Fuari-.jpg","alt":"","width":1240,"height":620,"aspectRatio":2,"fitMode":"cover","sizeBytes":296688,"mimeType":"image/jpeg"},"kunKart":{"url":"/kariyer-onizleme-3/media/2024/08/mezun_karti_1.jpeg","originalPath":"2024/08/mezun_karti_1.jpeg","alt":"","width":550,"height":664,"aspectRatio":0.828,"fitMode":"contain","sizeBytes":233955,"mimeType":"image/jpeg"},"yetenekKapisi":{"url":"/kariyer-onizleme-3/media/2025/01/yetenek-kapisi.jpg","originalPath":"2025/01/yetenek-kapisi.jpg","alt":"","width":1920,"height":1080,"aspectRatio":1.778,"fitMode":"cover","sizeBytes":121084,"mimeType":"image/jpeg"},"iskur":{"url":"/kariyer-onizleme-3/media/2024/08/ISKUR-Staj-Portali-.jpg","originalPath":"2024/08/ISKUR-Staj-Portali-.jpg","alt":"","width":1240,"height":620,"aspectRatio":2,"fitMode":"cover","sizeBytes":396719,"mimeType":"image/jpeg"},"alumniPortal":{"url":"/kariyer-onizleme-3/media/2024/08/Mezun-Bilgi-Sistemi-Kullanima-Acildi-.jpg","originalPath":"2024/08/Mezun-Bilgi-Sistemi-Kullanima-Acildi-.jpg","alt":"","width":1240,"height":620,"aspectRatio":2,"fitMode":"cover","sizeBytes":363399,"mimeType":"image/jpeg"},"careerDays":{"url":"/kariyer-onizleme-3/media/2026/04/Kariyer-Gunleri-1200x628-1-scaled.jpg","originalPath":"2026/04/Kariyer-Gunleri-1200x628-1-scaled.jpg","alt":"","width":2560,"height":1340,"aspectRatio":1.91,"fitMode":"cover","sizeBytes":1983118,"mimeType":"image/jpeg"},"aboutBanner":{"url":"/kariyer-onizleme-3/media/2025/01/hakkimizda-banner-1.jpg","originalPath":"2025/01/hakkimizda-banner-1.jpg","alt":"","width":1920,"height":600,"aspectRatio":3.2,"fitMode":"cover","sizeBytes":86573,"mimeType":"image/jpeg"}},"snapshotDate":"2026-10-19"}}],"$L5","$L6"]}],["$L7","$L8"],"$L9"]}],"loading":null,"isPartial":false}
+b:T3135,<h1>Kariyer Danışmanlığı ve Koçluğu</h1>				
+					<section>
+  
+
+      
+            KÜN Kariyer Yönetimi ve Mezun İlişkileri Ofisi
+          <h2>
+            Kariyer Yolculuğunu Birlikte Planlayalım
+          </h2>
+          <p>
+            Meslekleri daha yakından tanımak, kariyer hedeflerini belirlemek ve kişisel gelişim sürecini doğru adımlarla planlamak isteyen öğrencilerimize ve mezunlarımıza birebir destek sunuyoruz.
+          </p>
+              Detaylı Bilgi
+            <a href="mailto:kariyer@kapadokya.edu.tr">
+              kariyer@kapadokya.edu.tr
+            </a>
+        
+      
+        
+            &#128188;
+              Meslek ve Alan Bilgisi
+            <h3>
+              Kariyer Danışmanlığı
+            </h3>
+            <p>
+              Meslekler, çalışma alanları ve kariyer seçenekleri hakkında merak ettiğiniz tüm konularda Kariyer Danışmanınızdan, bölüm veya program öğretim görevlisinden birebir bilgi ve rehberlik alabilirsiniz.
+            </p>
+            <a href="https://form.kapadokya.edu.tr/f/kariyer-danismanligi-koclugu-basvuru-formu-"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Kariyer danışmanlığı başvuru formuna git">
+              →
+            </a>
+        
+            &#127919;
+              Hedef ve Gelişim Planı
+            <h3>
+              Kariyer Koçluğu
+            </h3>
+        
+          
+              Öğrencilerimiz İçin
+            <h4>
+              Kariyer Koçluğu
+            </h4>
+            <p>
+              Psikolojiye dayalı koçluk yöntemleriyle potansiyelinizi keşfedin, kariyer hedeflerinizi planlı ve adımları net bir haritayla şekillendirin. Kariyer koçlarımızla birebir görüşmek için başvurabilirsiniz.
+            </p>
+              <a href="https://forms.cloud.microsoft/r/35qDj6UNur?origin=lprLink"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Öğrenci Başvuru Formu
+                →
+              </a>
+          
+              Mezunlarımız İçin
+            <h4>
+              Kariyer Koçluğu
+            </h4>
+            <p>
+              İş hayatındaki yeni adımlarınızı veya kariyer dönüşümlerinizi planlı ve stratejik bir yaklaşımla yönetmek için mezunlarımıza özel kariyer koçluğu desteğimizden yararlanabilirsiniz.
+            </p>
+              <a href="https://forms.cloud.microsoft/r/xXjJPxFgy6?origin=lprLink"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Mezun Başvuru Formu
+                →
+              </a>
+        
+          Size uygun kariyer hizmetini seçerek ilgili başvuru formuna ulaşabilirsiniz.
+  
+      Görüşme Süresi
+      <strong>En fazla 1 saat</strong>
+      <p>Görüşme sayısı ihtiyaca göre belirlenir.</p>
+  Görüşme Şekli
+  <strong>Çevrimiçi veya yüz yüze</strong>
+  <p>Microsoft Teams veya uygunluk durumuna göre yüz yüze.</p>
+  Başvuru Kanalı
+  <strong>Form veya e-posta</strong>
+  <p>Talepler ofisimiz tarafından organize edilir.</p>
+  
+    <h2>
+      Danışmanlık Görüşmeleri Hakkında
+    </h2>
+<p>
+  Yapılacak görüşmeler en fazla bir saat sürmekte olup, görüşme sayısı ihtiyaca göre belirlenir. Öğrencilerimizin kariyer danışmanlarıyla birebir görüşme talebinde bulunabilmeleri için başvuru formunu doldurmaları yeterlidir.
+</p>
+<p>
+  Mezunlarımızın kariyer koçu ile bireysel görüşme talebinde bulunabilmeleri için başvuru formunu doldurmaları veya kariyer@kapadokya.edu.tr adresine taleplerini iletmeleri yeterlidir.
+</p>
+<p>
+  Görüşmeler, danışan ve danışmanın uygunluk durumuna göre çevrimiçi olarak Microsoft Teams üzerinden veya yüz yüze gerçekleştirilecektir. Ofisimiz görüşme taleplerini organize ederek size en kısa sürede bilgi verecektir.
+</p>
+  
+    <h2>
+      Kariyer Danışmanlarımız
+    </h2>
+  <a href="#lisansustu">Lisansüstü Programlar</a>
+  <a href="#onlisans-saglik">Ön Lisans Sağlık</a>
+  <a href="#bilisim">Bilişim</a>
+  <a href="#havacilik">Havacılık</a>
+  <a href="#diger-onlisans">Diğer Ön Lisans</a>
+  <a href="#itbf">İTBF</a>
+  <a href="#mtgsf">MTGSF</a>
+  <a href="#bbtf">BBTF</a>
+  <a href="#dis-hekimligi">Diş Hekimliği</a>
+  <a href="#sbyo">Sağlık Bilimleri</a>
+  <a href="#bolumler">Uygulamalı Bilimler Yüksekokulu</a>
+  
+
+<details open>
+  <summary>
+    Lisansüstü Programlar
+  </summary>
+      <strong>Dr. Öğr. Üyesi Namık Yücel Birol</strong>
+      Dil ve Konuşma Terapisi (Tezli)
+      Dil ve Konuşma Terapisi (Tezsiz)
+      <strong>Dr. Öğr. Üyesi Ali Ilgaz</strong>
+      Gastronomi ve Mutfak Sanatları (Tezli)
+      Gastronomi ve Mutfak Sanatları (Tezsiz)
+      <strong>Dr. Öğr. Üyesi Mete Çal</strong>
+      İngiliz Dili ve Edebiyatı (Tezli)
+      İngiliz Dili ve Edebiyatı (Tezsiz)
+      <strong>Dr. Öğr. Üyesi Aytülü Dırık</strong>
+      Kent, Çevre ve Yerel Yönetimler Yüksek Lisans (Tezli)
+      Kent, Çevre ve Yerel Yönetimler Yüksek Lisans (Tezsiz)
+      <strong>Dr. Öğr. Üyesi Tolga Ulusoy</strong>
+      Kültürel Çalışmalar (Tezli)
+      Kültürel Çalışmalar (Tezsiz)
+      <strong>Dr. Öğr. Üyesi Hülya Osmanoğlu</strong>
+      Odyoloji Yüksek Lisans (Tezli)
+      Odyoloji Yüksek Lisans (Tezsiz)
+      <strong>Doç. Dr. Derya Atalan Ergin</strong>
+      Psikoloji (Tezli)
+      <strong>Dr. Öğr. Üyesi Teoman Aktan</strong>
+      Siyaset Bilimi ve Kamu Yönetimi Yüksek Lisans (Tezli)
+      Siyaset Bilimi ve Kamu Yönetimi Yüksek Lisans (Tezsiz)
+      <strong>Dr. Öğr. Üyesi Bülent Sungur</strong>
+      Siyaset Bilimi ve Uluslararası İlişkiler (Doktora)
+      <strong>Doç. Dr. Mehmet Bahar</strong>
+      Sürdürülebilir Turizm Yönetimi (Tezli)
+      Sürdürülebilir Turizm Yönetimi (Tezsiz)
+      <strong>Dr. Öğr. Üyesi Ömer Sarı</strong>
+      Turist Rehberliği (Tezli)
+      Turist Rehberliği (Tezsiz)
+      Turist Rehberliği (Tezsiz) (Uzaktan Öğretim)
+      <strong>Dr. Öğr. Üyesi Bülent Sungur</strong>
+      Uluslararası İlişkiler (Tezli)
+      Uluslararası İlişkiler (Tezsiz)
+      <strong>Dr. Öğr. Üyesi Hüsamettin Alperen Alabaş</strong>
+      Havacılık Teknolojileri ve Yönetimi (Tezli)
+      Havacılık Teknolojileri ve Yönetimi (Tezsiz)
+      <strong>Dr. Öğr. Üyesi Mehmet Serkan Demirci</strong>
+      Aile Danışmanlığı (Tezli)
+      Aile Danışmanlığı (Tezsiz)
+      <strong>Doç. Dr. Halil İbrahim Ünser</strong>
+      Türkiyat Araştırmaları (Doktora)
+</details>
+
+<details>
+  <summary>
+    Ön Lisans Sağlık Bölümleri
+  </summary>
+    <strong>Öğr. Gör. Özgen Özge</strong>Ağız ve Diş Sağlığı
+    <strong>Öğr. Gör. Ali Bozkurt</strong>Ameliyathane Hizmetleri
+    <strong>Öğr. Gör. Elif Zeynep Metin Gemici</strong>Anestezi
+    <strong>Öğr. Gör. İrem Yiğit</strong>Diyaliz
+    <strong>Öğr. Gör. Safiye Esersoy Akça</strong>Fizyoterapi
+    <strong>Öğr. Gör. Nermin Akbayır</strong>İlk ve Acil Yardım
+    <strong>Öğr. Gör. Emine Gürsoy</strong>Odyometri
+    <strong>Öğr. Gör. Bahadır Özel</strong>Optisyenlik
+    <strong>Dr. Öğr. Üyesi Işıl Eranıl</strong>Patoloji Laboratuvar Teknikleri
+    <strong>Öğr. Gör. Meltem Çelik</strong>Radyoterapi
+    <strong>Dr. Öğr. Üyesi Hüseyin Yiğit</strong>Tıbbi Görüntüleme Teknikleri
+    <strong>Öğr. Gör. Duygu Yılmaz</strong>Diş Protez Teknolojisi
+    <strong>Öğr. Gör. Nazife Akman</strong>Tıbbi Laboratuvar Teknikleri
+</details>
+
+<details>
+  <summary>
+    Bilişim Bölümleri
+  </summary>
+    <strong>Öğr. Gör. Ahmet Remzi Koç</strong>Robotik ve Yapay Zeka Programı
+    <strong>Öğr. Gör. Ömer Öztaş</strong>Bulut Bilişim Operatörlüğü
+    <strong>Dr. Öğr. Üyesi Ekrem Kürşad Dal</strong>Bilgisayar Teknolojisi
+    <strong>Öğr. Gör. Hatice Et</strong>Siber Güvenlik Programı
+    <strong>Öğr. Gör. İlknur Kayacan</strong>Yapay Zeka Operatörlüğü
+</details>
+
+<details>
+  <summary>
+    Havacılık Bölümleri
+  </summary>
+    <strong>Öğr. Gör. Bahar Akçadağ Arslan</strong>İnsansız Hava Aracı Teknolojisi ve Operatörlüğü
+    <strong>Öğr. Gör. Elif Nur Doğan</strong>Sivil Hava Ulaştırma İşletmeciliği
+    <strong>Öğr. Gör. Seda Gül Toğlacı</strong>Sivil Havacılık Kabin Hizmetleri
+    <strong>Öğr. Gör. Yusuf Sergen Taşcı</strong>Uçak Teknolojisi
+    <strong>Öğr. Gör. Hamza Ceylan</strong>Sivil Hava Ulaştırma İşletmeciliği (İST)
+    <strong>Öğr. Gör. Sevda Bozdemir</strong>Sivil Havacılık Kabin Hizmetleri (İST)
+    <strong>Öğr. Gör. Eren Sezer</strong>Uçak Teknolojisi (İST)
+    <strong>Öğr. Gör. Semih Saylam</strong>Uçuş Harekat Yöneticiliği (İST)
+</details>
+
+<details>
+  <summary>
+    Diğer Ön Lisans Bölümleri
+  </summary>
+    <strong>Öğr. Gör. Sena Tınkır</strong>Bilgisayar Programcılığı
+    <strong>Dr. Öğr. Üyesi Elce Tutar</strong>Ceza İnfaz ve Güvenlik Hizmetleri
+    <strong>Öğr. Gör. Mert Kırık</strong>Turist Rehberliği
+</details>
+
+<details>
+  <summary>
+    İnsan ve Toplum Bilimleri Fakültesi
+  </summary>
+    <strong>Prof. Dr. Şafak Oğuz, Dr. Öğr. Üyesi Bülent Sungur</strong>Siyaset Bilimi ve Uluslararası İlişkiler (İngilizce)
+    <strong>Dr. Öğr. Üyesi Nihan Simge Soyöz</strong>İngiliz Dili ve Edebiyatı
+    <strong>Dr. Öğr. Üyesi Ayşe Sungur</strong>İngilizce Mütercim ve Tercümanlık
+    <strong>Dr. Esen Yangın Kiremit</strong>Psikoloji
+    <strong>Doç. Dr. Yusuf Gökkaplan</strong>Türk Dili ve Edebiyatı
+    <strong>Dr. Öğr. Üyesi Bülent Özçelik</strong>Siyaset Bilimi ve Kamu Yönetimi
+</details>
+
+<details>
+  <summary>
+    Mimarlık, Tasarım ve Güzel Sanatlar Fakültesi
+  </summary>
+    <strong>Dr. Öğr. Üyesi Sinem Kızılaslan</strong>Kentsel Tasarım ve Peyzaj Mimarlığı
+      <strong>Dr. Öğr. Üyesi Seda Kızıltepe</strong>
+      İç Mimarlık ve Çevre Tasarımı
+      <strong>Dr. Öğr. Üyesi Zeki Kamil Ülkenli</strong>
+      Şehir ve Bölge Planlama
+    <strong>Dr. Öğr. Üyesi Çağhan Ağca</strong>Grafik Tasarım
+</details>
+
+<details>
+  <summary>
+    Bilgisayar ve Bilişim Teknolojileri Fakültesi
+  </summary>
+    <strong>Dr. Öğr. Üyesi Solmaz Yılmaz</strong>Bilgi Güvenliği Teknolojisi
+    <strong>Dr. Öğr. Üyesi Ahmet Ertuğrul Arık</strong>Bilişim Sistemleri ve Teknolojileri
+    <strong>Dr. Öğr. Üyesi Özlem Hatice Dağdelen</strong>Veri Bilimi ve Analitiği
+    <strong>Dr. Öğr. Üyesi Gözde Katırcıoğlu İşgüç</strong>Yapay Zeka ve Makine Öğrenmesi
+    <strong>Doç. Dr. Pınar Kızıloğlu</strong>Yazılım Geliştirme
+    <strong>Dr. Öğr. Üyesi Adem Özdemir</strong>Yönetim Bilişim Sistemleri
+</details>
+
+<details>
+  <summary>
+    Diş Hekimliği Fakültesi
+  </summary>
+    <strong>Dr. Öğr. Üyesi Elif Nur Beyaz</strong>Diş Hekimliği
+</details>
+
+<details>
+  <summary>
+    Sağlık Bilimleri Yüksekokulu
+  </summary>
+    <strong>Dr. Öğr. Üyesi Gülşah GÜNEŞ ŞAHİN</strong>Beslenme ve Diyetetik
+    <strong>Dr. Öğr. Üyesi Özgür Seyfi DENLİ</strong>Çocuk Gelişimi
+    <strong>Öğr. Gör. Gökçe Sultan BAL İMAMOĞLU</strong>Dil ve Konuşma Terapisi
+    <strong>Dr. Öğr. Üyesi Meral BAŞARAN</strong>Ebelik
+    <strong>Dr. Öğr. Üyesi Kazım BAYRAM</strong>Fizyoterapi ve Rehabilitasyon
+    <strong>Dr. Öğr. Üyesi Gülşah BEKTAŞ</strong>Hemşirelik
+    <strong>Dr. Öğr. Üyesi Hülya OSMANOĞLU</strong>Odyoloji
+</details>
+
+<details>
+  <summary>
+    Uygulamalı Bilimler Yüksekokulu
+  </summary>
+    <strong>Dr. Öğr. Üyesi Ali Ilgaz</strong>Gastronomi ve Mutfak Sanatları
+    <strong>Arş. Gör. Havva Sena Honamlı</strong>Havacılık Elektrik ve Elektroniği
+    <strong>Dr. Öğr. Üyesi Tayfun Aydoğdu</strong>Havacılık Yönetimi
+    <strong>Öğr. Gör. Burak Güler</strong>Uçak Gövde ve Motor Bakımı
+    <strong>Dr. Öğr. Üyesi Ömer Sarı</strong>Turizm Rehberliği
+</details>
+  
+    <h2>
+      Kariyer danışmanlığı görüşmesi için talebinizi iletebilirsiniz.
+    </h2>
+<p>
+  Kariyer Yönetimi ve Mezun İlişkileri Ofisimiz, görüşme taleplerinizi organize ederek danışman ve danışan uygunluğuna göre size en kısa sürede bilgi verecektir.
+</p>
+  <a href="https://form.kapadokya.edu.tr/f/kariyer-danismanligi-koclugu-basvuru-formu-" target="_blank" rel="noopener">
+    Başvuru Formunu Doldur
+  </a>
+  <a href="mailto:kariyer@kapadokya.edu.tr">
+    E-posta Gönder
+  </a>
+</section>5:["$","main",null,{"id":"main-content","className":"pt-28 sm:pt-36 pb-24 px-4 sm:px-6","children":["$","div",null,{"className":"max-w-[1200px] mx-auto","children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ana Sayfa\",\"item\":\"https://abdullah-clds.github.io/kariyer-onizleme-3/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Kariyer Danışmanları\",\"item\":\"https://abdullah-clds.github.io/kariyer-onizleme-3/kariyer-danismanlari\"}]}"}}],["$","nav",null,{"aria-label":"Sayfa yolu","className":"mb-6","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-2 text-xs sm:text-sm text-[var(--muted)]","children":[["$","li","/0",{"className":"inline-flex items-center gap-2","children":[false,["$","$La",null,{"href":"/","className":"transition-colors hover:text-[var(--accent)]","children":"Ana Sayfa"}]]}],["$","li","/kariyer-danismanlari1",{"className":"inline-flex items-center gap-2","children":[["$","span",null,{"aria-hidden":"true","className":"opacity-45","children":"/"}],["$","span",null,{"aria-current":"page","className":"font-medium line-clamp-1 max-w-[300px] sm:max-w-md text-[var(--foreground)]","children":"Kariyer Danışmanları"}]]}]]}]}]],["$","header",null,{"className":"max-w-4xl mb-10","children":[["$","p",null,{"className":"text-[11px] font-semibold uppercase tracking-[0.16em] text-[#946400] mb-2.5","children":["Kapadokya Üniversitesi · ","KÜN Kariyer"]}],["$","h1",null,{"className":"font-[family-name:var(--font-display)] text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-[-0.025em] leading-[1.12] text-[var(--foreground)]","children":"Kariyer Danışmanları"}]]}],["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-12 gap-10 items-start","children":[["$","div",null,{"className":"lg:col-span-8 space-y-8","children":[["$","div",null,{"className":"rounded-[10px] bg-[#002855] text-white p-7 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5","children":[["$","div",null,{"children":[["$","p",null,{"className":"text-xs font-bold uppercase tracking-[0.18em] text-[#F2A900] mb-1","children":"Birebir Görüşme"}],["$","h2",null,{"className":"font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold","children":"Kariyer Danışmanlığı & Koçluğu Başvurusu"}]]}],["$","a",null,{"href":"https://form.kapadokya.edu.tr/f/kariyer-danismanligi-koclugu-basvuru-formu-","target":"_blank","rel":"noopener noreferrer","className":"shrink-0 px-6 py-3.5 rounded-lg bg-[#00838B] hover:bg-[#006d74] text-white text-sm font-semibold transition-colors","children":"Başvuru Formu ↗"}]]}],["$","div",null,{"className":"bg-white rounded-[10px] p-6 sm:p-10 border border-[#E7E2D6]","children":["$","div",null,{"className":"wp-prose","dangerouslySetInnerHTML":{"__html":"$b"}}]}],false,false,false]}],"$Lc"]}]]}]}]
+6:["$","footer",null,{"className":"bg-[#001A38] text-[#F4F1EA] pt-16 pb-24 lg:pb-10 px-4 sm:px-6 border-t border-white/10","children":["$","div",null,{"className":"max-w-[1200px] mx-auto","children":[["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-14 border-b border-white/12","children":[["$","div",null,{"className":"lg:col-span-4 space-y-5","children":[["$","div",null,{"className":"relative h-11 w-[178px] brightness-0 invert","children":["$","$Ld",null,{"src":"/kariyer-onizleme-3/media/2024/07/logo-4.png","alt":"Kapadokya Üniversitesi","fill":true,"sizes":"180px","className":"object-contain object-left"}]}],["$","div",null,{"children":[["$","p",null,{"className":"text-sm font-semibold text-white","children":"Kariyer Yönetimi ve Mezun İlişkileri Ofisi"}],["$","p",null,{"className":"text-[11px] text-[#F2A900] uppercase tracking-[0.16em] font-semibold mt-1","children":"Akıl · Ahlak · Adalet · Adap"}]]}],["$","address",null,{"className":"not-italic text-sm text-white/70 space-y-2 leading-relaxed","children":[["$","p",null,{"children":["Mustafapaşa Yerleşkesi",["$","br",null,{}],"50420 - Mustafapaşa, Ürgüp / Nevşehir"]}],["$","p",null,{"children":["$","a",null,{"href":"tel:+903843535009","className":"hover:text-white transition-colors","children":["T: ","(384) 353 5009"]}]}],["$","div",null,{"className":"flex flex-wrap gap-x-4 gap-y-1 pt-1","children":[["$","a",null,{"href":"mailto:kariyer@kapadokya.edu.tr","className":"text-[#F2A900] hover:underline","children":"kariyer@kapadokya.edu.tr"}],["$","a",null,{"href":"mailto:mezun@kapadokya.edu.tr","className":"text-[#F2A900] hover:underline","children":"mezun@kapadokya.edu.tr"}]]}]]}],["$","div",null,{"className":"flex items-center gap-2 pt-1","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/showcase/k%C3%BCn-kariyer/","target":"_blank","rel":"noopener noreferrer","aria-label":"Kapadokya Üniversitesi Kariyer Ofisi LinkedIn","className":"px-3 py-1.5 rounded-md border border-white/15 text-xs font-medium text-white/80 hover:text-white hover:border-[#F2A900] hover:bg-white/5 transition-colors","children":"LinkedIn"}],["$","a","X (Twitter)",{"href":"https://x.com/kunkariyer","target":"_blank","rel":"noopener noreferrer","aria-label":"Kapadokya Üniversitesi Kariyer Ofisi X (Twitter)","className":"px-3 py-1.5 rounded-md border border-white/15 text-xs font-medium text-white/80 hover:text-white hover:border-[#F2A900] hover:bg-white/5 transition-colors","children":"X (Twitter)"}],["$","a","Instagram",{"href":"https://www.instagram.com/kunkariyer/","target":"_blank","rel":"noopener noreferrer","aria-label":"Kapadokya Üniversitesi Kariyer Ofisi Instagram","className":"px-3 py-1.5 rounded-md border border-white/15 text-xs font-medium text-white/80 hover:text-white hover:border-[#F2A900] hover:bg-white/5 transition-colors","children":"Instagram"}]]}]]}],["$","div",null,{"className":"lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-10","children":[["$","div","Kariyer Ofisi",{"children":[["$","h2",null,{"className":"font-[family-name:var(--font-display)] text-[11px] font-bold uppercase tracking-[0.16em] text-[#F2A900] mb-4","children":"Kariyer Ofisi"}],["$","ul",null,{"className":"space-y-2.5","children":[["$","li","/hakkimizda",{"children":["$","$La",null,{"href":"/hakkimizda","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Hakkımızda"}]}],["$","li","/calisma-esaslarimiz",{"children":["$","$La",null,{"href":"/calisma-esaslarimiz","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Çalışma Esaslarımız"}]}],["$","li","/kariyer-danismanlari",{"children":["$","$La",null,{"href":"/kariyer-danismanlari","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Kariyer Danışmanlığı"}]}],["$","li","/kariyer-toplulugu",{"children":["$","$La",null,{"href":"/kariyer-toplulugu","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Kariyer Topluluğu"}]}],"$Le"]}]]}],"$Lf","$L10"]}]]}],"$L11","$L12"]}]}]
+7:["$","script","script-0",{"src":"/kariyer-onizleme-3/_next/static/chunks/95fa2294605886a5.js","async":true}]
+8:["$","script","script-1",{"src":"/kariyer-onizleme-3/_next/static/chunks/57b3535f0a78e4e1.js","async":true}]
+9:["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]
+c:["$","aside",null,{"className":"lg:col-span-4 lg:sticky lg:top-28 space-y-5","children":["$","nav",null,{"aria-label":"Kurumsal sayfa navigasyonu","className":"bg-white rounded-[10px] p-6 border border-[var(--foreground)]/8 space-y-6","children":[["$","div","Ofisimiz",{"children":[["$","h2",null,{"className":"text-[11px] font-bold uppercase tracking-[0.18em] text-[#946400] mb-2.5","children":"Ofisimiz"}],["$","ul",null,{"className":"space-y-1","children":[["$","li","/hakkimizda",{"children":["$","$La",null,{"href":"/hakkimizda","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Hakkımızda"}]}],["$","li","/calisma-esaslarimiz",{"children":["$","$La",null,{"href":"/calisma-esaslarimiz","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Çalışma Esaslarımız"}]}],["$","li","/kariyer-toplulugu",{"children":["$","$La",null,{"href":"/kariyer-toplulugu","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Kariyer Topluluğu"}]}],["$","li","/sikca-sorulan-sorular",{"children":["$","$La",null,{"href":"/sikca-sorulan-sorular","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Sıkça Sorulan Sorular"}]}]]}]]}],["$","div","Kariyer Gelişimi",{"children":[["$","h2",null,{"className":"text-[11px] font-bold uppercase tracking-[0.18em] text-[#946400] mb-2.5","children":"Kariyer Gelişimi"}],["$","ul",null,{"className":"space-y-1","children":[["$","li","/kariyer-danismanlari",{"children":["$","$La",null,{"href":"/kariyer-danismanlari","aria-current":"page","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors bg-[#002855] text-white font-semibold","children":"Kariyer Danışmanları"}]}],["$","li","/kariyer-secimi",{"children":["$","$La",null,{"href":"/kariyer-secimi","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Kariyer Seçimi"}]}],["$","li","/ozgecmis-hazirlama-ve-mulakat-becerileri",{"children":["$","$La",null,{"href":"/ozgecmis-hazirlama-ve-mulakat-becerileri","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Özgeçmiş & Mülakat"}]}],["$","li","/egitim-ve-etkinlikler",{"children":["$","$La",null,{"href":"/egitim-ve-etkinlikler","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Eğitim ve Etkinlikler"}]}],["$","li","/benden-ne-olur",{"children":["$","$La",null,{"href":"/benden-ne-olur","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Benden Ne Olur?"}]}],["$","li","/cumhurbaskanligi-insan-kaynaklari-ofisinin-dijital-platformu-yetenek-kapisi",{"children":["$","$La",null,{"href":"/cumhurbaskanligi-insan-kaynaklari-ofisinin-dijital-platformu-yetenek-kapisi","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Yetenek Kapısı"}]}]]}]]}],["$","div","Mezun Hizmetleri",{"children":[["$","h2",null,{"className":"text-[11px] font-bold uppercase tracking-[0.18em] text-[#946400] mb-2.5","children":"Mezun Hizmetleri"}],["$","ul",null,{"className":"space-y-1","children":[["$","li","/mezunlar",{"children":["$","$La",null,{"href":"/mezunlar","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Mezunlarımızdan"}]}],"$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"]}]]}]]}]}]
+e:["$","li","/sikca-sorulan-sorular",{"children":["$","$La",null,{"href":"/sikca-sorulan-sorular","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Sıkça Sorulan Sorular"}]}]
+f:["$","div","Fırsatlar & Rehberler",{"children":[["$","h2",null,{"className":"font-[family-name:var(--font-display)] text-[11px] font-bold uppercase tracking-[0.16em] text-[#F2A900] mb-4","children":"Fırsatlar & Rehberler"}],["$","ul",null,{"className":"space-y-2.5","children":[["$","li","/firsatlar?tur=is",{"children":["$","$La",null,{"href":"/firsatlar?tur=is","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"İş İlanları"}]}],["$","li","/firsatlar?tur=staj",{"children":["$","$La",null,{"href":"/firsatlar?tur=staj","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Staj İlanları"}]}],["$","li","/etkinlikler",{"children":["$","$La",null,{"href":"/etkinlikler","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Kariyer Etkinlikleri"}]}],["$","li","/duyurular",{"children":["$","$La",null,{"href":"/duyurular","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Duyurular ve Haberler"}]}],["$","li","/benden-ne-olur",{"children":["$","$La",null,{"href":"/benden-ne-olur","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Benden Ne Olur?"}]}],["$","li","/ozgecmis-hazirlama-ve-mulakat-becerileri",{"children":["$","$La",null,{"href":"/ozgecmis-hazirlama-ve-mulakat-becerileri","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"CV & Mülakat Rehberi"}]}]]}]]}]
+10:["$","div","Mezun Hizmetleri",{"children":[["$","h2",null,{"className":"font-[family-name:var(--font-display)] text-[11px] font-bold uppercase tracking-[0.16em] text-[#F2A900] mb-4","children":"Mezun Hizmetleri"}],["$","ul",null,{"className":"space-y-2.5","children":[["$","li","/mezunlar",{"children":["$","$La",null,{"href":"/mezunlar","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Mezunlarımızdan"}]}],["$","li","/mezun-oluyorum",{"children":["$","$La",null,{"href":"/mezun-oluyorum","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Mezun Oluyorum"}]}],["$","li","/mezun-karti",{"children":["$","$La",null,{"href":"/mezun-karti","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Mezun Kartı & KÜN Kart"}]}],["$","li","/mezun-bilgi-sistemi",{"children":["$","$La",null,{"href":"/mezun-bilgi-sistemi","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Mezun Bilgi Sistemi"}]}],["$","li","/mezuniyet-torenleri",{"children":["$","$La",null,{"href":"/mezuniyet-torenleri","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Mezuniyet Törenleri"}]}],["$","li","/mezunlar-dernegi",{"children":["$","$La",null,{"href":"/mezunlar-dernegi","className":"text-sm text-white/75 hover:text-white transition-colors link-hover inline-block","children":"Mezunlar Derneği"}]}]]}]]}]
+11:["$","div",null,{"className":"py-5 border-b border-white/10 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-xs text-white/65","children":[["$","span",null,{"className":"uppercase tracking-[0.14em] text-white/45 font-semibold","children":"Resmi Portallar:"}],[["$","a","Yetenek Kapısı",{"href":"https://www.yetenekkapisi.org/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1 hover:text-[#F2A900] transition-colors","children":["Yetenek Kapısı",["$","span",null,{"aria-hidden":"true","className":"opacity-60","children":"↗"}]]}],["$","a","Mezun Bilgi Sistemi",{"href":"https://mezun.kapadokya.edu.tr/mezun-iliskileri/mezun-bilgi-sistemi","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1 hover:text-[#F2A900] transition-colors","children":["Mezun Bilgi Sistemi",["$","span",null,{"aria-hidden":"true","className":"opacity-60","children":"↗"}]]}],["$","a","KÜN Kart",{"href":"https://kapadokya.edu.tr/kunkart","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1 hover:text-[#F2A900] transition-colors","children":["KÜN Kart",["$","span",null,{"aria-hidden":"true","className":"opacity-60","children":"↗"}]]}],["$","a","KÜN Mobil (Mezun Kart)",{"href":"https://ogek.kapadokya.edu.tr/ogrenci/kun-mobil/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1 hover:text-[#F2A900] transition-colors","children":["KÜN Mobil (Mezun Kart)",["$","span",null,{"aria-hidden":"true","className":"opacity-60","children":"↗"}]]}],["$","a","Mezunlar Derneği (KÜNMED)",{"href":"https://mezun.kapadokya.edu.tr/mezun-iliskileri/mezunlar-dernegi","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1 hover:text-[#F2A900] transition-colors","children":["Mezunlar Derneği (KÜNMED)",["$","span",null,{"aria-hidden":"true","className":"opacity-60","children":"↗"}]]}],["$","a","Kapadokya Üniversitesi",{"href":"https://kapadokya.edu.tr","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1 hover:text-[#F2A900] transition-colors","children":["Kapadokya Üniversitesi",["$","span",null,{"aria-hidden":"true","className":"opacity-60","children":"↗"}]]}],["$","a","KVKK Aydınlatma Metni",{"href":"https://kapadokya.edu.tr/kvkk","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1 hover:text-[#F2A900] transition-colors","children":["KVKK Aydınlatma Metni",["$","span",null,{"aria-hidden":"true","className":"opacity-60","children":"↗"}]]}]]]}]
+12:["$","div",null,{"className":"pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-white/50","children":[["$","p",null,{"children":["© ",2026," ","Kapadokya Üniversitesi"," — ","Kariyer Yönetimi ve Mezun İlişkileri Ofisi",". Tüm hakları saklıdır."]}],["$","div",null,{"className":"flex flex-wrap items-center gap-4","children":[["$","$La",null,{"href":"/arama","className":"hover:text-white transition-colors","children":"Site İçi Arama"}],["$","$La",null,{"href":"/iletisim","className":"hover:text-white transition-colors","children":"İletişim"}],["$","a",null,{"href":"https://kapadokya.edu.tr/kvkk","target":"_blank","rel":"noopener noreferrer","className":"hover:text-white transition-colors","children":"KVKK"}],["$","a",null,{"href":"https://kapadokya.edu.tr","target":"_blank","rel":"noopener noreferrer","className":"hover:text-white transition-colors","children":"kapadokya.edu.tr"}]]}]]}]
+15:null
+16:["$","li","/mezun-oluyorum",{"children":["$","$La",null,{"href":"/mezun-oluyorum","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Mezun Oluyorum"}]}]
+17:["$","li","/mezun-karti",{"children":["$","$La",null,{"href":"/mezun-karti","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Mezun Kartı & KÜN Kart"}]}]
+18:["$","li","/mezun-bilgi-sistemi",{"children":["$","$La",null,{"href":"/mezun-bilgi-sistemi","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Mezun Bilgi Sistemi"}]}]
+19:["$","li","/mezuniyet-torenleri",{"children":["$","$La",null,{"href":"/mezuniyet-torenleri","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Mezuniyet Törenleri"}]}]
+1a:["$","li","/mezunlar-dernegi",{"children":["$","$La",null,{"href":"/mezunlar-dernegi","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Mezunlar Derneği"}]}]
+1b:["$","li","/uyelik-basvurusu",{"children":["$","$La",null,{"href":"/uyelik-basvurusu","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Üyelik Başvurusu"}]}]
+1c:["$","li","/dernek-tuzugu",{"children":["$","$La",null,{"href":"/dernek-tuzugu","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Dernek Tüzüğü"}]}]
+1d:["$","li","/dernek-iletisim",{"children":["$","$La",null,{"href":"/dernek-iletisim","className":"block px-3.5 py-2 rounded-xl text-sm transition-colors text-[var(--foreground)]/80 hover:bg-[#F4F1EA] hover:text-[#002855]","children":"Dernek İletişim"}]}]
